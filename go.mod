@@ -4,9 +4,9 @@ go 1.27.0
 
 require (
 	github.com/gobwas/ws v1.6.1
-	github.com/gospider007/gson v0.0.0-20261215060648-f32e6ab4ed9a
+	github.com/gospider007/gson v0.0.0-20261223055617-0ad6138daa02
 	github.com/gospider007/re v0.0.0-20260824054539-32823144d328
-	github.com/gospider007/tools v0.0.0-20261215060554-dcd477ad1b9d
+	github.com/gospider007/tools v0.0.0-20261223055615-b40152754f66
 )
 
 require (
